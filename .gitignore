@@ -1,0 +1,11 @@
+# data and large files are not part of this repository
+*.fastq
+*.fastq.gz
+*.bam
+*.bai
+*.bedgraph
+*.bw
+# editor / Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store

@@ -1,0 +1,15 @@
+# Python environment for the codon-resolution analysis (steps 14-15) and plotting.
+# STAR, Cutadapt, umi_tools, samtools, Subread and the R packages are installed separately (see README).
+name: trnG-UCC-riboseq
+channels:
+  - conda-forge
+dependencies:
+  - python=3.13.5
+  - numpy=2.3.3
+  - pandas=2.3.3
+  - scipy=1.17.1
+  - matplotlib=3.10.6
+  - scikit-learn=1.8.0
+  - seaborn=0.13.2
+  - openpyxl
+  - jupyter
